@@ -1,0 +1,1 @@
+this project involves the concepts of conventional descriptive statistics and how to utilize them.
