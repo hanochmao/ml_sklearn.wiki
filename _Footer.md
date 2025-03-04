@@ -1,1 +1,1 @@
-zzz
+The data involved in the project can be found in the directory "how to download and use data"
