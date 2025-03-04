@@ -1,1 +1,30 @@
-this project involves the concepts of conventional descriptive statistics and how to utilize them.
+# 描述性统计涉及的指标
+## 描述集中趋势
+### 均值
+
+### 中位数
+
+### 众数
+
+
+## 描述离散程度
+### 范围
+### 方差
+
+### 标准差
+
+### 四分位距
+
+
+## 描述分布形状
+### 偏度
+
+### 峰度
+
+## 描述相对位置
+### 百分位数
+### 四分位数
+
+
+## 描述相关性
+### 皮尔逊相关系数
