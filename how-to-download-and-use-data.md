@@ -1,6 +1,6 @@
 download data: 
 
-https://pan.baidu.com/s/10pxvCkXjLK1AuWYWfAgN2Q?pwd=x2dt 提取码: x2dt 
+https://pan.baidu.com/s/10pxvCkXjLK1AuWYWfAgN2Q?pwd=x2dt access code: x2dt 
 
 how to use:
 
